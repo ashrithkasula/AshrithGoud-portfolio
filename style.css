@@ -57,3 +57,27 @@ footer{border-top:1px solid var(--line);padding:22px max(28px,calc((100% - 1100p
 @media(max-width:950px){.skill-grid{grid-template-columns:repeat(5,1fr)}.hero{min-height:520px}.code-float{right:-15px}.about-contact{grid-template-columns:1fr 1fr}.contact-panel{grid-column:1/-1}}
 @media(max-width:700px){.site-header{height:68px;padding:0 18px}.menu-toggle{display:block;margin-left:auto;margin-right:15px}.nav{display:none;position:absolute;top:62px;left:15px;right:15px;flex-direction:column;gap:0;padding:8px;background:#081128f5}.nav.open{display:flex}.nav a{padding:11px}.nav-cta{font-size:11px;padding:9px 12px}.hero{grid-template-columns:1fr;padding-top:48px;gap:5px;text-align:center}.hero h1{letter-spacing:-3px}.hero h2{font-size:16px}.hero-description{margin-left:auto;margin-right:auto}.hero-actions,.quick-facts{justify-content:center}.hero-art{height:330px;max-width:440px;width:100%;margin:auto}.avatar{transform:scale(.82)}.code-float{right:0;font-size:18px}.chip-one{left:0}.section{padding-left:18px;padding-right:18px}.section-heading h2{font-size:24px}.section-heading{gap:10px}.skill-grid{grid-template-columns:repeat(3,1fr);gap:9px}.skill-card{min-height:135px}.project-grid{grid-template-columns:1fr}.project-visual{height:120px}.project-content p{min-height:0}.about-contact{grid-template-columns:1fr}.contact-panel{grid-column:auto}.quote-panel{min-height:190px}footer{flex-wrap:wrap;gap:10px;justify-content:center;text-align:center}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}#bg{display:none}}
+/* MOBILE CONTENT VISIBILITY FIX */
+@media screen and (max-width: 700px) {
+
+    .reveal {
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+    }
+
+    .reveal.visible {
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none !important;
+    }
+
+    .hero,
+    .skills-section,
+    .projects-section,
+    .about-contact,
+    footer {
+        visibility: visible;
+    }
+
+}
