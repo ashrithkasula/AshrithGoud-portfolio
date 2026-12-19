@@ -4,6 +4,23 @@
 ========================================= */
 
 // ELEMENTS
+if ("scrollRestoration" in history) {
+  history.scrollRestoration = "manual";
+}
+
+function resetPageScroll() {
+  if (!window.location.hash) {
+    window.scrollTo({
+      top: 0,
+      left: 0,
+      behavior: "auto"
+    });
+  }
+}
+
+window.addEventListener("pageshow", () => {
+  resetPageScroll();
+});
 const canvas = document.getElementById("bg");
 const ctx = canvas ? canvas.getContext("2d", { alpha: true }) : null;
 
